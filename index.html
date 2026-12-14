@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Traffic Signal Recognition</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>AI Traffic Signal Recognition</h1>
+        <p>Intelligent Traffic Signal Detection Using Artificial Intelligence</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#recognition">Recognition</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Recognize Traffic Signals Using AI</h2>
+        <p>Upload a traffic signal image and let our AI model identify it.</p>
+    </section>
+
+    <section class="container" id="recognition">
+        <h2>Upload Traffic Signal Image</h2>
+
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <div class="preview">
+            <img id="previewImage" alt="Traffic signal preview">
+        </div>
+
+        <button id="inspectBtn" onclick="predictImage()">Inspect Traffic Signal</button>
+        <button class="clear-btn" onclick="clearImage()">Clear</button>
+
+        <div class="result">
+            <h2>AI Prediction Result</h2>
+            <h3 id="signalResult">Waiting for image...</h3>
+            <p id="confidence">Confidence: --</p>
+            <p id="message">Upload an image to begin.</p>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>
+            This project uses Artificial Intelligence and Machine Learning
+            to recognize traffic signals as Red, Yellow or Green.
+            It is developed using Google Teachable Machine, HTML, CSS and JavaScript.
+        </p>
+    </section>
+
+    <footer>
+        <p>AI Traffic Signal Recognition | MCA Major Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #1e3a8a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 15px;
+    background: #dbeafe;
+}
+
+.hero h2 {
+    margin-bottom: 12px;
+    color: #1e3a8a;
+}
+
+.container {
+    background: white;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #cbd5e1;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+}
+
+input[type="file"] {
+    margin: 15px;
+    padding: 10px;
+    max-width: 100%;
+}
+
+.preview {
+    margin: 20px auto;
+}
+
+#previewImage {
+    display: none;
+    max-width: 100%;
+    max-height: 280px;
+    border-radius: 10px;
+    border: 2px solid #cbd5e1;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.clear-btn {
+    background: #64748b;
+}
+
+.clear-btn:hover {
+    background: #475569;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.result {
+    background: #eff6ff;
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 10px;
+}
+
+.result h3 {
+    color: #1e3a8a;
+    margin: 12px;
+}
+
+.result p {
+    margin: 10px;
+}
+
+.about {
+    text-align: center;
+    padding: 35px 20px;
+    background: white;
+    line-height: 1.7;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 12px auto;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        margin: 0 8px;
+    }
+
+    .container {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}
